@@ -1,1 +1,2 @@
 # Amazon-Clone
+The Amazon Clone is a front-end web development project created using HTML, CSS, and JavaScript. It replicates the core design and user interface of the Amazon e-commerce website, providing an interactive and visually appealing shopping experience. The project focuses on clean layout structuring, responsive design, and dynamic UI components, making it a strong demonstration of modern front-end skills.
